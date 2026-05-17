@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_700">#2E7D32</color>
+    <color name="green_600">#388E3C</color>
+    <color name="green_100">#E8F5E9</color>
+    <color name="gold_600">#D69E2E</color>
+    <color name="pink_500">#E91E63</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="background">#F7FAF4</color>
+    <color name="card_bg">#FFFDE7</color> <!-- Light yellow/cream -->
+    <color name="wheat_dark">#FBC02D</color>
+</resources>
